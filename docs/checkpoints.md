@@ -16,6 +16,10 @@ original Base model, download its weights first and pass both local paths;
 missing paths fall back to the default perceptual artifacts, not the original
 Base model. See [inference](../subroformer/inference/README.md) for commands and loading rules.
 
+## Weight license
+
+The released SubRoformer checkpoints on [Hugging Face](https://huggingface.co/archimickey/SubRoformer) are licensed under the [MIT License](../LICENSE), covering commercial use, modification, fine-tuning/distillation, format conversion, redistribution (including in installers and Git LFS), and sublicensing. Because training included [MUSDB18-HQ](https://sigsep.github.io/datasets/musdb.html) and additional tracks, downstream users should review the dataset and track-level terms separately for their use case.
+
 The perceptual model adds 200k finetuning updates to the 1.4M EMA. Its evaluated
 EMA `.pt` copy has SHA-256
 `b96bcf33296f8dfca7b0e81c3745f25a589564594b546537f4e202da3b67cf32`.
